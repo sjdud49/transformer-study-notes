@@ -26,3 +26,12 @@ AI@Sogang PAS LLM 스터디에서 Transformer 구조를 학습하고 Harvard의 
 - [코드 읽기 순서와 출처](reference/harvard-annotated-transformer/README.md)
 
 원본 코드는 MIT 라이선스에 따라 수정 없이 보존한 참고 자료이다. 2026-12-21에 공식 저장소 커밋 `debc9fd747bb2123160a98046ad1c2d4da44a567`을 기준으로 가져왔으며, 학회 당시 사용했던 정확한 버전과 동일한지는 확인되지 않았다. 원본 전체 실행 및 학습은 이번 업로드에서 수행하지 않았다. 스터디 자료와 분석 기록은 개인 학습 활동이며 원본 코드의 저작권은 원 저작자에게 있다.
+
+## 면접 및 코드 학습 순서
+
+1. `attention`에서 Q/K의 내적과 scaling, softmax 후 V의 가중합을 추적한다.
+2. `MultiHeadedAttention`에서 `[batch, length, d_model]`이 여러 head로 분할된 뒤 결합되는 과정을 확인한다.
+3. `subsequent_mask`에서 decoder의 미래 토큰 제한이 학습 시 정보 누출을 막는 이유를 설명한다.
+4. `EncoderLayer`와 `DecoderLayer`를 비교하여 self-attention과 cross-attention의 입력 차이를 확인한다.
+
+이 항목은 복습용 코드 읽기 안내이며 추가로 수행한 자체 모델 학습이나 실험 결과는 아니다.
